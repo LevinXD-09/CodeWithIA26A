@@ -1,4 +1,55 @@
-/* ---------- Grundwerte ---------- */
-:root {
-  color-scheme: only light;
+/* Grundreset für saubere Abstände */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  background-color: #f8fafc;
+  color: #0f172a;
+}
+
+/* Container für die Überschrift */
+.hero-header {
+  text-align: center;
+  padding: 60px 20px;
+  background-color: #ffffff;
+  border-bottom: 1px solid #e2e8f0;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.03);
+}
+
+/* "CodeWith" */
+.subtitle-top {
+  font-size: 1.2rem;
+  font-weight: 600;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: #64748b;
+  margin-bottom: 4px;
+}
+
+/* "IA26A" mit modernem Farbverlauf */
+.main-title {
+  font-size: clamp(3rem, 8vw, 5.5rem); /* Passt sich automatisch der Bildschirmgröße an */
+  font-weight: 900;
+  letter-spacing: -0.02em;
+  line-height: 1.1;
+  background: linear-gradient(135deg, #2563eb, #06b6d4);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  margin-bottom: 16px;
+}
+
+/* "made by Levin" als kleines Badge */
+.author {
+  display: inline-block;
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: #475569;
+  background-color: #f1f5f9;
+  padding: 6px 14px;
+  border-radius: 999px;
+  border: 1px solid #e2e8f0;
 }
