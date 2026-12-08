@@ -42,8 +42,8 @@ body {
   margin-bottom: 16px;
 }
 
-/* "made by Levin" als kleines Badge */
-.author {
+/* Navigation zu "InteliJ" */
+.nav-intelij {
   display: inline-block;
   font-size: 0.9rem;
   font-weight: 500;
