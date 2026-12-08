@@ -4,79 +4,168 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="only light">
-  <meta name="description" content="CodeWithIA26A: Einstieg in IntelliJ und Java, Schritt für Schritt erklärt.">
+  <meta name="description" content="CodeWithIA26A: Einstieg in IntelliJ und Java, Schritt für Schritt erklärt und zum Durchklicken.">
   <title>CodeWithIA26A</title>
   <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
 </head>
 <body>
 
   <a class="skip-link" href="#inhalt">Zum Inhalt springen</a>
 
-  <header class="hero">
-    <p class="hero-pre">CodeWith</p>
-    <h1 class="hero-title">IA26A</h1>
-    <p class="hero-author">made by Levin</p>
-    <nav class="main-nav" aria-label="Themen">
-      <a href="#intellij">IntelliJ</a>
-      <a href="#java">Java</a>
-      <a href="#cpp">C++</a>
-    </nav>
+  <header class="site-header">
+    <div class="wrap bar">
+      <a class="brand" href="#top">CodeWith<b>IA26A</b></a>
+      <nav class="site-nav" aria-label="Themen">
+        <a href="#intellij">IntelliJ</a>
+        <a href="#java">Java</a>
+        <a href="#fehler">Fehler</a>
+        <a href="#quiz">Quiz</a>
+        <a href="#cpp">C++</a>
+      </nav>
+    </div>
+    <div class="progress" id="progress"></div>
   </header>
 
-  <main id="inhalt">
+  <div id="top" class="hero">
+    <div class="wrap hero-grid">
 
-    <section class="intro">
-      <h2>Unser Einstieg in IntelliJ und Java</h2>
-      <p>Hier findest du Schritt für Schritt, wie wir in der Klasse mit IntelliJ arbeiten und Java verstehen. Kurze Erklärungen, Beispiele zum Ausprobieren und nichts Überflüssiges.</p>
-    </section>
+      <div class="hero-text">
+        <p class="hero-pre">CodeWith</p>
+        <h1 class="hero-title">IA26A</h1>
+        <p class="hero-lead">Einstieg in IntelliJ und Java. Klick dich rechts durch ein echtes Programm und sieh, was in jeder Zeile passiert.</p>
+        <div class="hero-actions">
+          <a class="btn-main" href="#intellij">Los geht's</a>
+          <a class="btn-text" href="#fehler">Zum Fehler-Lexikon</a>
+        </div>
+        <p class="hero-author">made by Levin</p>
+      </div>
 
-    <section id="intellij">
+      <div class="stepper" id="stepper">
+        <div class="stepper-bar">
+          <span>Main.java</span>
+          <span id="step-count">Schritt 1 von 9</span>
+        </div>
+        <div class="stepper-code">
+          <span class="line"><span class="k">int</span> summe = <span class="n">0</span>;</span>
+          <span class="line"><span class="k">for</span> (<span class="k">int</span> i = <span class="n">1</span>; i &lt;= <span class="n">3</span>; i++) {</span>
+          <span class="line">    summe = summe + i;</span>
+          <span class="line">}</span>
+          <span class="line">System.out.println(summe);</span>
+        </div>
+        <div class="stepper-state">
+          <div>
+            <p class="state-label">Speicher</p>
+            <div class="mem" id="mem"></div>
+          </div>
+          <div>
+            <p class="state-label">Ausgabe</p>
+            <code class="out" id="out"></code>
+          </div>
+        </div>
+        <p class="stepper-note" id="note" aria-live="polite"></p>
+        <div class="stepper-ctl">
+          <button type="button" id="prev">Zurück</button>
+          <button type="button" id="next" class="is-primary">Weiter</button>
+          <button type="button" id="reset" class="push">Neu starten</button>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <main id="inhalt" class="wrap">
+
+    <section id="intellij" class="topic">
       <h2>IntelliJ</h2>
-      <p>So startest du dein erstes Projekt:</p>
-      <ol class="steps">
-        <li>Öffne IntelliJ und wähle <strong>New Project</strong>.</li>
-        <li>Wähle <strong>Java</strong> als Sprache und ein installiertes JDK.</li>
-        <li>Lege im Ordner <code>src</code> eine Klasse <code>Main</code> an.</li>
-        <li>Starte das Programm mit dem grünen Pfeil neben <code>main</code>.</li>
-      </ol>
+      <div class="prose">
+        <p>So startest du dein erstes Projekt. Hake die Schritte ab, dein Stand bleibt in diesem Browser gespeichert.</p>
+        <ol class="steps">
+          <li><label><input type="checkbox"> Öffne IntelliJ und wähle <strong>New Project</strong>.</label></li>
+          <li><label><input type="checkbox"> Wähle <strong>Java</strong> als Sprache und ein installiertes JDK.</label></li>
+          <li><label><input type="checkbox"> Lege im Ordner <code>src</code> eine Klasse <code>Main</code> an.</label></li>
+          <li><label><input type="checkbox"> Starte das Programm mit dem grünen Pfeil neben <code>main</code> (Windows und Linux: <code>Shift+F10</code>).</label></li>
+        </ol>
+        <p class="steps-done" id="steps-done"></p>
+      </div>
     </section>
 
-    <section id="java">
+    <section id="java" class="topic">
       <h2>Java</h2>
-      <p>Dein erstes Programm gibt einen Satz in der Konsole aus.</p>
+      <div class="prose">
+        <p>Dein erstes Programm gibt einen Satz in der Konsole aus. Kopiere es und probiere es in IntelliJ aus.</p>
 
-      <figure class="code-window">
-        <figcaption>Main.java</figcaption>
-        <pre tabindex="0"><code><span class="k">public class</span> Main {
+        <figure class="code-window">
+          <figcaption><span>Main.java</span><button type="button" data-copy>Kopieren</button></figcaption>
+          <pre tabindex="0"><code><span class="k">public class</span> Main {
     <span class="k">public static void</span> main(<span class="k">String</span>[] args) {
         <span class="k">String</span> klasse = <span class="s">"IA26A"</span>;
         System.out.println(<span class="s">"Hallo, "</span> + klasse + <span class="s">"!"</span>);
     }
 }</code></pre>
-      </figure>
+        </figure>
 
-      <p>Was hier passiert:</p>
-      <dl class="explain">
-        <dt><code>main</code></dt>
-        <dd>Hier beginnt dein Programm.</dd>
-        <dt><code>String</code></dt>
-        <dd>Ein Datentyp für Text. Die Variable <code>klasse</code> speichert ihn.</dd>
-        <dt><code>System.out.println</code></dt>
-        <dd>Gibt eine Zeile in der Konsole aus.</dd>
-      </dl>
+        <dl class="explain">
+          <dt><code>main</code></dt>
+          <dd>Hier beginnt dein Programm.</dd>
+          <dt><code>String</code></dt>
+          <dd>Ein Datentyp für Text. Die Variable <code>klasse</code> speichert ihn.</dd>
+          <dt><code>System.out.println</code></dt>
+          <dd>Gibt eine Zeile in der Konsole aus.</dd>
+        </dl>
+      </div>
     </section>
 
-    <section id="cpp">
+    <section id="fehler" class="topic">
+      <h2>Fehler-Lexikon</h2>
+      <div class="prose">
+        <p>Rote Wellenlinie in IntelliJ? Klick auf die Meldung und such sie hier.</p>
+        <details>
+          <summary><code>';' expected</code></summary>
+          <p>Am Ende einer Anweisung fehlt das Semikolon. In Java endet fast jede Zeile mit <code>;</code>. IntelliJ markiert die Stelle direkt hinter dem letzten Zeichen.</p>
+        </details>
+        <details>
+          <summary><code>cannot find symbol</code></summary>
+          <p>Java kennt den Namen nicht. Meistens ist es ein Tippfehler (Groß- und Kleinschreibung zählt: <code>String</code>, nicht <code>string</code>) oder die Variable wurde nie angelegt.</p>
+        </details>
+        <details>
+          <summary><code>NullPointerException</code></summary>
+          <p>Du benutzt eine Variable, die auf nichts zeigt (<code>null</code>). Prüfe, ob das Objekt vorher wirklich erzeugt oder zugewiesen wurde.</p>
+        </details>
+      </div>
+    </section>
+
+    <section id="quiz" class="topic">
+      <h2>Quiz</h2>
+      <div class="prose">
+        <div class="quiz" data-right="Richtig. Die zweite Zeile überschreibt a mit 4 + 2." data-wrong="Nicht ganz. Die zweite Zeile überschreibt a mit 4 + 2. Probier es noch einmal.">
+          <p class="quiz-q">Was gibt dieser Code aus?</p>
+          <figure class="code-window">
+            <pre tabindex="0"><code><span class="k">int</span> a = <span class="n">4</span>;
+a = a + <span class="n">2</span>;
+System.out.println(a);</code></pre>
+          </figure>
+          <div class="quiz-options">
+            <button type="button">4</button>
+            <button type="button" data-correct="true">6</button>
+            <button type="button">a</button>
+          </div>
+          <p class="quiz-feedback" aria-live="polite"></p>
+        </div>
+      </div>
+    </section>
+
+    <section id="cpp" class="topic">
       <h2>C++</h2>
-      <div class="soon">
-        <p>Hier folgt der Einstieg in C++.</p>
+      <div class="prose">
+        <div class="soon"><p>Hier folgt der Einstieg in C++.</p></div>
       </div>
     </section>
 
   </main>
 
   <footer class="site-footer">
-    <p>Made by Levin</p>
+    <p>Made by Levin für die Klasse IA26A</p>
   </footer>
 
 </body>
