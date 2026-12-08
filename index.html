@@ -4,25 +4,80 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="only light">
+  <meta name="description" content="CodeWithIA26A: Einstieg in IntelliJ und Java, Schritt für Schritt erklärt.">
   <title>CodeWithIA26A</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-  <header class="hero-header">
-    <p class="subtitle-top">CodeWith</p>
-    <h1 class="main-title">IA26A</h1>
-    <p class="author">made by Levin</p>
-    <nav class="main-nav">
-      <p class="nav-intelij">InteliJ</p>
-      <p class="nav-java">Java</p>
-      <p class="nav-c++">C++</p>
+  <a class="skip-link" href="#inhalt">Zum Inhalt springen</a>
+
+  <header class="hero">
+    <p class="hero-pre">CodeWith</p>
+    <h1 class="hero-title">IA26A</h1>
+    <p class="hero-author">made by Levin</p>
+    <nav class="main-nav" aria-label="Themen">
+      <a href="#intellij">IntelliJ</a>
+      <a href="#java">Java</a>
+      <a href="#cpp">C++</a>
     </nav>
   </header>
-    
-  <main class="main-top">
-    <p>Unser Einstieg in das programm InteliJ & die verwendung von "Java".</p>
-  </main>  
+
+  <main id="inhalt">
+
+    <section class="intro">
+      <h2>Unser Einstieg in IntelliJ und Java</h2>
+      <p>Hier findest du Schritt für Schritt, wie wir in der Klasse mit IntelliJ arbeiten und Java verstehen. Kurze Erklärungen, Beispiele zum Ausprobieren und nichts Überflüssiges.</p>
+    </section>
+
+    <section id="intellij">
+      <h2>IntelliJ</h2>
+      <p>So startest du dein erstes Projekt:</p>
+      <ol class="steps">
+        <li>Öffne IntelliJ und wähle <strong>New Project</strong>.</li>
+        <li>Wähle <strong>Java</strong> als Sprache und ein installiertes JDK.</li>
+        <li>Lege im Ordner <code>src</code> eine Klasse <code>Main</code> an.</li>
+        <li>Starte das Programm mit dem grünen Pfeil neben <code>main</code>.</li>
+      </ol>
+    </section>
+
+    <section id="java">
+      <h2>Java</h2>
+      <p>Dein erstes Programm gibt einen Satz in der Konsole aus.</p>
+
+      <figure class="code-window">
+        <figcaption>Main.java</figcaption>
+        <pre tabindex="0"><code><span class="k">public class</span> Main {
+    <span class="k">public static void</span> main(<span class="k">String</span>[] args) {
+        <span class="k">String</span> klasse = <span class="s">"IA26A"</span>;
+        System.out.println(<span class="s">"Hallo, "</span> + klasse + <span class="s">"!"</span>);
+    }
+}</code></pre>
+      </figure>
+
+      <p>Was hier passiert:</p>
+      <dl class="explain">
+        <dt><code>main</code></dt>
+        <dd>Hier beginnt dein Programm.</dd>
+        <dt><code>String</code></dt>
+        <dd>Ein Datentyp für Text. Die Variable <code>klasse</code> speichert ihn.</dd>
+        <dt><code>System.out.println</code></dt>
+        <dd>Gibt eine Zeile in der Konsole aus.</dd>
+      </dl>
+    </section>
+
+    <section id="cpp">
+      <h2>C++</h2>
+      <div class="soon">
+        <p>Hier folgt der Einstieg in C++.</p>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <p>Made by Levin für die Klasse IA26A</p>
+  </footer>
 
 </body>
 </html>
