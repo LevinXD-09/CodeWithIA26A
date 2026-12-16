@@ -182,7 +182,7 @@ code {
 
 .steps { list-style: none; }
 .steps li { margin: 0 0 10px; }
-.steps label { display: flex; gap: 12px; align-items: baseline; cursor: pointer; }
+.steps label { display: flex; gap: 12px; align-items: flex-start; cursor: pointer; }
 .steps input { accent-color: var(--blue); width: 1.1rem; height: 1.1rem; flex: none; transform: translateY(3px); }
 .steps li:has(input:checked) { color: var(--muted); }
 .steps-done { font-size: 0.95rem; color: var(--muted); }
