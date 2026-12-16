@@ -250,8 +250,8 @@ details p { padding: 0 0 16px 1.2rem; color: var(--muted); }
 }
 /* Titel-Text größe */
 .section-title {
-  font-size: 1.5rem !important;
-  font-weight: 700;
+  font-size: 1.4rem !important;
+  font-weight: 600;
   color: var(--ink);
-  margin-bottom: 8px;
+  margin-bottom: 5px;
 }
