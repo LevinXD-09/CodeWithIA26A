@@ -248,3 +248,10 @@ details p { padding: 0 0 16px 1.2rem; color: var(--muted); }
   background: var(--line);
   margin: 24px 0;
 }
+/* Titel-Text größe */
+.section-title {
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: var(--ink);
+  margin-bottom: 8px;
+}
