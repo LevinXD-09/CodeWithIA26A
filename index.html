@@ -99,9 +99,13 @@
         <!--  MAIN ( EINFÜHRUNG ) -->
         <figure class="code-window">
           <figcaption><span>Main.java</span><button type="button" data-copy>Kopieren</button></figcaption>
-          <pre tabindex="0"><code><span class="k">public class</span> Main {
-    <span class="k">public static void</span> main(<span class="k">String</span>[] args) {
-        <span class="k">String</span> klasse = <span class="s">"IA26A"</span>;
+          <pre tabindex="0"><code>public class Main {
+        public <span class="n">static void</span> <span class="k">main</span>(String[] args) {
+
+        // Variable
+        String klasse = <span class="s">"IA26A"</span>;
+
+        // Output
         System.out.println(<span class="s">"Hallo, "</span> + klasse + <span class="s">"!"</span>);
     }
 }</code></pre>
@@ -119,13 +123,13 @@
         <!-- VISITENKARTE ( ÜBUNG ) -->
         <figure class="code-window">
           <figcaption><span>Visitenkarte.java</span><button type="button" data-copy>Kopieren</button></figcaption>
-          <pre tabindex="0"><code><span class="k">public class</span> Visitenkarte {
-    <span class="k">public static void</span> main(<span class="k">String</span>[] args) {
+          <pre tabindex="0"><code>public class Visitenkarte {
+        public <span class="n">static void</span> <span class="k">main</span>(String[] args) {
 
         // Variablen
-        <span class="k">String</span> name = <span class="s">"Lena Müller"</span>;
-        <span class ="n">int</span> alter = <span class="n">19</span>;
-        <span class ="n">double</span> groesse = <span class"n">1.78</span>;
+        String name = <span class="s">"Lena Müller"</span>;
+        <span class ="n">int</span> alter = <span class="k">19</span>;
+        <span class ="n">double</span> groesse = <span class="k">1.78</span>;
 
         // Output
         System.out.printf(<span class="s">"Hallo, ich heiße %s, ich bin %d jahre alt und %.2f Meter groß!"</span>, name, alter, groesse);
