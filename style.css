@@ -14,6 +14,7 @@
   --code-str: #9be8b0;
   --code-num: #f6c177;
   --code-pink: #f472b6;
+  --code-grey: #8b949e;
   --font-body: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
   --font-code: ui-monospace, "Cascadia Code", "JetBrains Mono", Menlo, Consolas, monospace;
 }
@@ -137,6 +138,7 @@ code {
 .s { color: var(--code-str); }
 .n { color: var(--code-num); }
 .p { color: var(--code-pink); }
+.g { color: var(--code-grey); }
 
 .stepper-state {
   display: grid; grid-template-columns: 1fr 7rem; gap: 16px;
