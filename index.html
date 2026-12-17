@@ -202,7 +202,42 @@
       </d1>
         
         <div class="trennlinie"></div>
+
+        <!-- SCANNER ( EINFÜHRUNG ) -->
+        <p class="section-title"><strong>04</strong> - Scanner</p>
+
+
+        <figure class="code-window">
+          <span class="n">import</span> java.util.Scanner;
           
+          <figcaption><span>Scanner_Lernen.java</span><button type="button" data-copy>Kopieren</button></figcaption>
+          <pre tabindex="0"><code><span class="n">public class</span> Scanner_Lernen {
+     public <span class="n"> static void</span> <span class="k">main</span>(String[] args) {
+
+          Scanner scan = <span class="n">new</span> Scanner(System.<span class="p">in</span>);
+          <span class="g">// Variablen</span>
+          String name;
+          <span class="n">int</span> alter;
+          <span class="n">double</span> groesse;
+
+          <span class="g">// Output == Abfrage</span>
+          System.<span class="p">out</span>.println(<span class="s">"</span><span class="n">\n</span><span class="s">Bitte gib Folgende Daten ein:"</span>);
+          System.<span class="p">out</span>.print(<span class="s">"Deinen Namen ---> "</span>);
+          name = scan.nextLine();
+          System.<span class="p">out</span>.print(<span class="s">"Dein Alter ---> "</span>);
+          alter = scan.nextInt();
+          System.<span class="p">out</span>.print(<span class="s">"Deine größe ---> "</span>);
+          groesse = scan.nextDouble();
+ 
+          <span class="g">// Output == Lösungssatz</span>
+          System.<span class="p">out</span>.printf(<span class="s">"%nDu heißt %s, bist %d jahre alt und %.2fm groß."</span>, name, alter, groesse);
+     }
+}</code></pre>
+        </figure>
+
+        
+        <div class="trennlinie"></div>
+        
         <!-- <span class ="k" ist Blau // <span class ="s" ist Grün // <span class ="n" ist Orange // <span class="p" ist Pink // <span class="g" ist Grau -->
       </div>
     </section>
