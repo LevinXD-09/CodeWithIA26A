@@ -139,7 +139,7 @@
           <span class ="n">double</span> groesse = <span class="k">1.78</span>;
     
           <span class="g">// Output</span>
-          System.<span class="p">out</span>.printf(<span class="s">"Hallo, ich heiße %s, ich bin %d jahre alt und %.2f Meter groß!"</span>, name, alter, groesse);
+          System.<span class="p">out</span>.println(<span class="s">"Hallo, ich heiße "</span> + name + <span class="s">", ich bin "</span> + alter + <span class="s">" jahre alt und "</span> + groesse + <span class="s">" Meter groß!"</span>);
      }
 }</code></pre>
         </figure>
@@ -151,13 +151,16 @@
           <dd>Datentyp für Dezimalzahlen. Die Variable <code>alter</code> speichert ihn.</dd>
           <dt><code>double</code></dt>
           <dd>Datentyp für Kommazahlen. Die Variable<code>groesse</code>speichert ihn.</dd>
-          <dt><code>System.out.printf</code></dt>
-          <dd>Gib eine "formatted" Zeile im Konsolenfenster aus.</dd>
+          <dt><code>System.out.println</code></dt>
+          <dd>Gibt den Inhalt im Konsolenfenster aus und macht einen Zeilenumbruch am ende.</dd>
         </dl>
 
         <div class="trennlinie"></div>
 
         <!-- KASSENBON (ÜBUNG) -->
+        <p class="section-title"><strong>03</strong> - Kassenbon</p>
+        <p>gibt folgendes in der Konsole aus: "3 x Döner á 6,50 Euro = 19,50 Euro". Hier werden die einfachsten 3 Datentypen benutzt, welche man kennen sollte. <code>[ String | int | double ]</code></p>
+        
 
         <figure class="code-window">
           <figcaption><span>Kassenbon.java</span><button type="button" data-copy>Kopieren</button></figcaption>
@@ -173,7 +176,7 @@
             <span class="n">double</span> ergebnis = menge * preis;
 
             <span class="g">// Output</span>
-            System.<span class="p">out</span>.printf(<span class="s">"%d x %s à %.2f Euro = %.2f Euro"</span>, menge, artikel, preis, ergebnis);
+            System.<span class="p">out</span>.printf(<span class="s">"%d x %s à %.2f Euro = %.2f Euro %n"</span>, menge, artikel, preis, ergebnis);
      }
 }</code></pre>
         </figure>
