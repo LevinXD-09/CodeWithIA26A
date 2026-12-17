@@ -248,46 +248,11 @@ details p { padding: 0 0 16px 1.2rem; color: var(--muted); }
   background: var(--line);
   margin: 24px 0;
 }
-/* Aufklappbarer Java-Bereich */
-.javadetail {
-  border-bottom: 1px solid var(--line);
-}
-
-.javasummary {
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  padding: 14px 0;
-  cursor: pointer;
-  font-weight: 600;
-  list-style: none;
-}
-
-/* Standard-Pfeil entfernen */
-.javasummary::-webkit-details-marker {
-  display: none;
-}
-
-/* Eigenen Pfeil hinzufügen */
-.javasummary::before {
-  content: "▶";
-  color: var(--blue);
-  font-size: 0.8rem;
-  transition: transform 0.2s;
-}
-
-.javadetail[open] .javasummary::before {
-  transform: rotate(90deg);
-}
 
 /* Titel-Text größe */
 .section-title {
-  display: inline;
-  font-size: 1.3rem;
-  font-weight: 500;
-  margin: 0;
-}
-
-.section-title strong {
-  font-weight: 800;
+  font-size: 1.3rem !important;
+  font-weight: 500 !important;
+  color: var(--ink);
+  margin-bottom: 2px !important;
 }
