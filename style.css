@@ -209,14 +209,14 @@ code {
 
 /* Normale Details ohne Trennlinien */
 details {
-  border: none !important;
-  box-shadow: none !important;
+  border: none;
+  box-shadow: none;
 }
 
 /* Fehler-Details mit Trennlinien */
 details.details-fehler {
-  border-top: 1px solid var(--line) !important;
-  border-bottom: 1px solid var(--line) !important;
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
 }
 
 /* Überschrift */
