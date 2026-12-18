@@ -205,17 +205,18 @@ code {
 .explain { display: grid; grid-template-columns: max-content 1fr; gap: 10px 24px; align-items: baseline; }
 .explain dd { margin: 0; }
 
-/* Details-Bereich */
+/* ===== Details-Bereich ===== */
 
-/* Standard: keine Trennlinien */
+/* Normale Details ohne Trennlinien */
 details {
-  border: none;
+  border: none !important;
+  box-shadow: none !important;
 }
 
-/* Fehler-Details: mit Trennlinien */
+/* Fehler-Details mit Trennlinien */
 details.details-fehler {
-  border-top: 1px solid var(--line);
-  border-bottom: 1px solid var(--line);
+  border-top: 1px solid var(--line) !important;
+  border-bottom: 1px solid var(--line) !important;
 }
 
 /* Überschrift */
@@ -233,6 +234,7 @@ details p {
   padding: 0 0 16px 1.2rem;
   color: var(--muted);
 }
+/* Ende Detail Bereich */
 
 .quiz-q { font-weight: 600; }
 .quiz-options { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 16px; }
@@ -278,10 +280,4 @@ details p {
   font-weight: 500 !important;
   color: var(--ink);
   margin-bottom: 2px !important;
-}
-
-details,
-details.details-fehler {
-  border: none !important;
-  box-shadow: none !important;
 }
