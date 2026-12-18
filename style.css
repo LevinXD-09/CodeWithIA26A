@@ -279,3 +279,9 @@ details p {
   color: var(--ink);
   margin-bottom: 2px !important;
 }
+
+details,
+details.details-fehler {
+  border: none !important;
+  box-shadow: none !important;
+}
