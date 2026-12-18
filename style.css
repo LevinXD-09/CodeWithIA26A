@@ -206,7 +206,6 @@ code {
 .explain dd { margin: 0; }
 
 /* ===== Details-Bereich ===== */
-details { border-bottom: 1px solid var(--line); }
 details:first-of-type { border-top: 1px solid var(--line); }
 summary { padding: 14px 0; cursor: pointer; font-weight: 600; }
 summary::marker { color: var(--blue); }
