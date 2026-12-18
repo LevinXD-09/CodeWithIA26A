@@ -205,8 +205,10 @@ code {
 .explain { display: grid; grid-template-columns: max-content 1fr; gap: 10px 24px; align-items: baseline; }
 .explain dd { margin: 0; }
 
-details { border-bottom: 1px solid var(--line); }
-details:first-of-type { border-top: 1px solid var(--line); }
+/* Details bereich */
+details { border: none; }
+details.details-fehler { border-bottom: 1px solid var(--line); }
+details.details-fehler:first-of-type { border-top: 1px solid var(--line); }
 summary { padding: 14px 0; cursor: pointer; font-weight: 600; }
 summary::marker { color: var(--blue); }
 details p { padding: 0 0 16px 1.2rem; color: var(--muted); }
