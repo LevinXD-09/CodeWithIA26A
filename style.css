@@ -334,7 +334,7 @@ details.details-klick summary::marker {
 details.details-klick summary::before,
 details.details-klick summary::after {
     content: "↑";
-    color: var(--blue);
+    color: var(--code-grey);
     font-size: 1.2rem;
     transition: transform 0.3s ease;
 }
