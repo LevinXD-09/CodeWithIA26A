@@ -249,7 +249,7 @@ details p { padding: 0 0 16px 1.2rem; color: var(--muted); }
   height: 1px;
   background: var(--line);
   margin: 24px 0;
-  margin-left: -10% !important; 
+   margin: 24px 0 24px -10% !important;
 }
 
 /* Titel-Text größe */
