@@ -139,6 +139,7 @@ code {
 .n { color: var(--code-num); }
 .p { color: var(--code-pink); }
 .g { color: var(--code-grey); }
+.b { color: var(--blue); }
 
 .stepper-state {
   display: grid; grid-template-columns: 1fr 7rem; gap: 16px;
