@@ -308,7 +308,7 @@ details.details-start[open] > summary::marker {
 }
 @media (max-width: 560px) {
   .brand { display: none; }
-  .explain { grid-template-columns: 1fr; gap: 2px; }
+  .explain { grid-template-columns: 1fr; gap: 4px; }
   .explain dd { margin-bottom: 12px; }
   .stepper-state { grid-template-columns: 1fr 5rem; }
 }
