@@ -203,7 +203,14 @@ code {
 }
 .code-window button:hover { background: #2a3f66; }
 
-.explain { display: grid; grid-template-columns: max-content 1fr; gap: 10px 24px; align-items: baseline !important; }
+/* ===== Explain Bereich ===== */
+.explain { 
+  display: grid; 
+  grid-template-columns: max-content 1fr; 
+  row-gap: 16px;
+  gap: 10px 24px; 
+  align-items: baseline !important; 
+}
 .explain dd { margin: 0; }
 
 /* ===== Details-Bereich ===== */
