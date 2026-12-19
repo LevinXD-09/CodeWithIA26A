@@ -271,8 +271,7 @@ details p {
   width: 120% !important;
   height: 1px;
   background: var(--line);
-  margin: 24px 0;
-   margin: 24px 0 24px -10% !important;
+  margin: 24px 0 24px -10% !important;
 }
 
 /* Titel-Text größe */
