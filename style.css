@@ -203,7 +203,7 @@ code {
 }
 .code-window button:hover { background: #2a3f66; }
 
-.explain { display: grid; grid-template-columns: max-content 1fr; gap: 10px 24px; align-items: baseline; }
+.explain { display: grid; grid-template-columns: max-content 1fr; gap: 10px 24px; align-items: baseline !important; }
 .explain dd { margin: 0; }
 
 /* ===== Details-Bereich ===== */
@@ -308,7 +308,7 @@ details.details-start[open] > summary::marker {
 }
 @media (max-width: 560px) {
   .brand { display: none; }
-  .explain { grid-template-columns: 1fr; gap: 4px; }
+  .explain { grid-template-columns: 1fr; gap: 2px; }
   .explain dd { margin-bottom: 12px; }
   .stepper-state { grid-template-columns: 1fr 5rem; }
 }
