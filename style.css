@@ -245,7 +245,7 @@ details p { padding: 0 0 16px 1.2rem; color: var(--muted); }
 
 /* Trennlinie für HTML */
 .trennlinie {
-  width: 120%;
+  width: 120% !important;
   height: 1px;
   background: var(--line);
   margin: 24px 0;
