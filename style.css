@@ -183,7 +183,6 @@ code {
   font-size: 1.7rem; line-height: 1.2; letter-spacing: -0.02em;
 }
 .prose { max-width: 42rem; }
-.prose > * + * { margin-top: 16px; }
 
 .steps { list-style: none; }
 .steps li { margin: 0 0 10px; }
@@ -203,15 +202,18 @@ code {
 }
 .code-window button:hover { background: #2a3f66; }
 
-/* ===== Explain Bereich ===== */
-.explain { 
-  display: grid; 
-  grid-template-columns: max-content 1fr; 
-  row-gap: 16px !important;
-  gap: 10px 24px; 
-  align-items: baseline !important; 
+/* ===== Explain-Bereich ===== */
+.explain {
+    display: grid;
+    grid-template-columns: max-content 1fr;
+    row-gap: 24px;
+    column-gap: 24px;
+    align-items: baseline;
 }
-.explain dd { margin: 0; }
+
+.explain dd {
+    margin: 0;
+}
 
 /* ===== Details-Bereich ===== */
 
