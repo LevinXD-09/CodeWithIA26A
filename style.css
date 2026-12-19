@@ -299,29 +299,29 @@ details {
     font-weight: 600;
     color: var(--code-grey);
     cursor: pointer;
-    margin: 20px 0 !important;
+    margin: 0px 0 !important;
 }
 
 /* ===== Klick-details ===== */
 
 details.details-klick {
-    border-bottom: none !important;
-    border-top: none !important;
+    border: none !important;
+    margin: 0 !important;
 }
 
-/* Summary */
 details.details-klick summary {
     display: flex;
     align-items: center;
     justify-content: center;
     gap: 12px;
+
     list-style: none;
     padding: 5px 0;
+    margin: 0 !important;
     cursor: pointer;
     font-weight: 600;
 }
 
-/* Standard-Marker entfernen */
 details.details-klick summary::-webkit-details-marker {
     display: none;
 }
@@ -330,7 +330,6 @@ details.details-klick summary::marker {
     content: "";
 }
 
-/* Beide Pfeile */
 details.details-klick summary::before,
 details.details-klick summary::after {
     content: "↑";
@@ -339,22 +338,11 @@ details.details-klick summary::after {
     transition: transform 0.3s ease;
 }
 
-/* Abstand */
-details.details-klick summary::before {
-    margin-right: 12px;
-}
-
-details.details-klick summary::after {
-    margin-left: 12px;
-}
-
-/* Pfeile beim Öffnen drehen */
 details.details-klick[open] summary::before,
 details.details-klick[open] summary::after {
     transform: rotate(180deg);
 }
 
-/* Inhalt */
 details.details-klick p {
     padding: 0 0 16px 1.2rem;
     color: var(--muted);
