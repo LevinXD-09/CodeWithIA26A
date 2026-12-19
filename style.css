@@ -292,3 +292,20 @@ details {
   color: var(--ink);
   margin-bottom: 2px !important;
 }
+
+/* ===== Klick-Hinweis ===== */
+.klick-hinweis {
+    text-align: center;
+    font-weight: 600;
+    color: var(--blue);
+    cursor: pointer;
+    margin: 20px 0 !important;
+}
+
+.pfeil {
+    display: block;
+    font-size: 2rem;
+    line-height: 1.2;
+    color: var(--blue);
+    margin-top: 5px;
+}
