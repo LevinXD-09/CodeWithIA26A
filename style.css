@@ -207,7 +207,7 @@ code {
 .explain { 
   display: grid; 
   grid-template-columns: max-content 1fr; 
-  row-gap: 16px;
+  row-gap: 16px !important;
   gap: 10px 24px; 
   align-items: baseline !important; 
 }
@@ -284,6 +284,7 @@ details.details-start > summary::after {
 details.details-start > summary::marker {
     content: "▶ ";
     color: var(--blue);
+    transition: transform 0.3s ease;
 }
 
 details.details-start[open] > summary::marker {
