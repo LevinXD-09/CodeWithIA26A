@@ -206,11 +206,34 @@ code {
 .explain dd { margin: 0; }
 
 /* ===== Details-Bereich ===== */
-details { border-bottom: 1px solid var(--line); }
-details:first-of-type { border-top: 1px solid var(--line); }
-summary { padding: 14px 0; cursor: pointer; font-weight: 600; }
-summary::marker { color: var(--blue); }
-details p { padding: 0 0 16px 1.2rem; color: var(--muted); }
+details {
+  border-bottom: 1px solid var(--line);
+  margin-top: 0;
+}
+
+details:first-of-type {
+  border-top: 1px solid var(--line);
+}
+
+summary {
+  padding: 14px 0;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+summary::marker {
+  color: var(--blue);
+}
+
+details p {
+  padding: 0 0 16px 1.2rem;
+  color: var(--muted);
+}
+
+/* Abstand zwischen mehreren Details entfernen */
+.prose > details + details {
+  margin-top: 0;
+}
 
 /* ===== Quiz-Bereich ====== */
 .quiz-q { font-weight: 600; }
