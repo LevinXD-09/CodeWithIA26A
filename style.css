@@ -235,6 +235,16 @@ details p {
   margin-top: 0;
 }
 
+/* Obere Linie des ersten Details-Elements */
+details.details-start {
+  border-top: 1px solid var(--line);
+}
+
+/* Untere Linien aller Details-Elemente */
+details {
+  border-bottom: 1px solid var(--line);
+}
+
 /* ===== Quiz-Bereich ====== */
 .quiz-q { font-weight: 600; }
 .quiz-options { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 16px; }
