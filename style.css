@@ -206,7 +206,7 @@ code {
 .explain dd { margin: 0; }
 
 /* ===== Details-Bereich ===== */
-details { border-bottom: none }
+details { border-bottom: 1px solid var(--line); }
 details:first-of-type { border-top: 1px solid var(--line); }
 summary { padding: 14px 0; cursor: pointer; font-weight: 600; }
 summary::marker { color: var(--blue); }
@@ -245,7 +245,7 @@ details p { padding: 0 0 16px 1.2rem; color: var(--muted); }
 
 /* Trennlinie für HTML */
 .trennlinie {
-  width: 100%;
+  width: 120%;
   height: 1px;
   background: var(--line);
   margin: 24px 0;
