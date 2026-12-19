@@ -301,3 +301,11 @@ details {
     cursor: pointer;
     margin: 20px 0 !important;
 }
+
+/* ===== Klick-details =====*/
+details.details-klick {
+  border-bottom: none !important;
+  border-top: none !important;
+  
+}
+
