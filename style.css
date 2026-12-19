@@ -305,7 +305,7 @@ details {
 .pfeil {
     display: block;
     font-size: 2rem;
-    line-height: 1.2;
+    line-height: 0.5;
     color: var(--blue);
-    margin-top: 5px;
+    margin-top: 3px;
 }
