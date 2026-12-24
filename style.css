@@ -363,3 +363,21 @@ details.details-klick > summary {
 details.details-klick p {
     color: var(--muted);
 }
+
+/* Top-Glossar Trennlinie */
+.nav-glossar::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 1px;
+  height: 18px;
+  background: linear-gradient(
+    to bottom,
+    transparent,
+    #cbd5e1 20%,
+    #cbd5e1 80%,
+    transparent
+  );
+}
