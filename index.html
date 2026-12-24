@@ -343,8 +343,10 @@
     <section id="quiz" class="topic">
       <h2>Quiz</h2>
       <div class="prose">
-        <div class="quiz" data-right="Richtig. Die zweite Zeile überschreibt a mit 4 + 2." data-wrong="Nicht ganz. Die zweite Zeile überschreibt a mit 4 + 2. Probier es noch einmal.">
-          <p class="quiz-q">Was gibt dieser Code aus?</p>
+        <!-- Quiz 01 -->
+        <div class="trennlinie"></div>
+        <div class="quiz" data-right="Richtig! Die zweite Zeile überschreibt a mit 4 + 2." data-wrong="Nicht ganz. Die zweite Zeile überschreibt a mit 4 + 2. Probier es noch einmal.">
+          <p class="section-title"><strong>01</strong> - Was gibt dieser Code aus?</p>
           <figure class="code-window">
             <pre tabindex="0"><code><span class="n">int</span> a = <span class="k">4</span>;
 a = a + <span class="k">2</span>;
@@ -357,6 +359,26 @@ System.<span class="p">out</span>.println(a);</code></pre>
           </div>
           <p class="quiz-feedback" aria-live="polite"></p>
         </div>
+        <!-- Quiz 02 -->
+        <div class="trennlinie"></div>
+        <div class="quiz" data-right="Richtig! Die zweite Zeile Überschreibt preis mit 7€." data-wrong="Nicht ganz. Die Lösung wäre 7€.">
+          <p class="section-title"><strong>02</strong> - Was gibt dieser Code aus?</p>
+          <figure class="code-window">
+            <span class="g">// Variablen</span>
+            <pre tabindex="0"><code><span class="n">double</span> preis = <span class="k">3.5</span>;
+preis = preis * <span class="k">2</span>;
+<span class="g">// Output == Lösung</span>              
+System.<span class="p">out</span>.printf(<span class="s">"%.2f€"</span>, preis);</code></pre>
+          </figure>
+          <div class="quiz-options">
+            <button type="button" data-correct="true">7€</button>
+            <button type="button">6€</button>
+            <button type="button">%.2f€</button>
+          </div>
+          <p class="quiz-feedback" aria-live="polite"></p>
+        </div>
+        <!-- Quiz 03 -->
+        
       </div>
     </section>
 
