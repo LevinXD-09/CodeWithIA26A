@@ -363,20 +363,3 @@ details.details-klick > summary {
 details.details-klick p {
     color: var(--muted);
 }
-
-/* Top-Glossar Trennlinie */
-/* Navigation */
-.site-nav {
-  display: flex !important;
-  align-items: center !important;
-  gap: 24px !important;
-}
-
-/* Glossar-Link */
-.site-nav .nav-glossar {
-  position: relative !important;
-  margin-left: 12px !important;
-  padding-left: 20px !important;
-  display: inline-flex !important;
-  align-items: center !important;
-}
