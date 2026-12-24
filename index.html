@@ -263,7 +263,7 @@
 <span class="n">public class</span> Scanner_Lernen {
      public <span class="n"> static void</span> <span class="k">main</span>(String[] args) {
 
-          Scanner scan = <span class="n">new</span> Scanner(System.<span class="p">in</span>);
+          Scanner scan = <span class="n">new</span> Scanner(System.<em><span class="p">in</span></em>);
           <span class="g">// Variablen</span>
           String name;
           <span class="n">int</span> alter;
@@ -320,7 +320,7 @@
 <span class="n">public class</span> Durchschnittsalter {
      public <span class="n"> static void</span> <span class="k">main</span>(String[] args) {
 
-          Scanner scan = <span class="n">new</span> Scanner(System.<span class="p">in</span>);
+          Scanner scan = <span class="n">new</span> Scanner(System.<em><span class="p">in</span></em>);
           <span class="g">// Variablen</span>
           <span class="n">int</span> alter1;
           <span class="n">int</span> alter2;
@@ -336,18 +336,20 @@
           alter3 = scan.nextint();
 
           <span class="g">// Rechnung</span>
-          <span class="n">int</span> durchschnittsalter = (alter1 + alter2 + alter3) / 3;
+          <span class="n">double</span> durchschnitt = (<span class="n">double</span>) (alter1 + alter2 + alter3) / <span class="k">3</span>;
  
           <span class="g">// Output == Lösungssatz</span>
-          System.<span class="p">out</span>.printf(<span class="s">"%nDas Durchschnittsalter beträgt %.2f."</span>, durchschnittsalter);
+          System.<span class="p">out</span>.printf(<span class="s">"%nDas Durchschnittsalter beträgt %.1f."</span>, durchschnitt);
      }
 }</code></pre>
         </figure>
         <p></p>
 
       <d1 class="explain">
-        <dt><code>import java.util.Scanner</code></dt>
+        <dt><code>(double)</code></dt>
         <dd>Erklärung import</dd>
+        <dt><code>%.1f</code></dt>
+        <dd>Erklärung</dd>
       </d1>
         <p></p>
 
