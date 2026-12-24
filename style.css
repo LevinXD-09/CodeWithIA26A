@@ -365,14 +365,34 @@ details.details-klick p {
 }
 
 /* Top-Glossar Trennlinie */
-.nav-glossar::before {
+/* Navigation */
+.site-nav {
+  display: flex !important;
+  align-items: center !important;
+  gap: 24px !important;
+}
+
+/* Glossar-Link */
+.site-nav .nav-glossar {
+  position: relative !important;
+  margin-left: 12px !important;
+  padding-left: 20px !important;
+  display: inline-flex !important;
+  align-items: center !important;
+}
+
+/* Dezente Trennlinie vor Glossar */
+.site-nav .nav-glossar::before {
   content: "" !important;
+  display: block !important;
   position: absolute !important;
   left: 0 !important;
   top: 50% !important;
   transform: translateY(-50%) !important;
+
   width: 1px !important;
   height: 18px !important;
+
   background: linear-gradient(
     to bottom,
     transparent,
