@@ -307,7 +307,55 @@
 
         <div class="trennlinie"></div>
 
+        <!-- Eiführung Scanner -->
+        <p class="section-title"><strong>05</strong> - Durchschnittsalter</p>
+        <p>Übung zum Bereich Scanner und wie dieser funktioniert. Der Code gibt den Durchschnitt von 3 verschiedenen Zahlen aus. Kopiere diesen Script und füge Ihn in IntelliJ aus.</p>
+
+        <details class="details-klick">
+        <summary class="klick-hinweis">Klick hier zum Öffnen der Übung</summary>
         
+        <figure class="code-window">
+          <figcaption><span>Durchschnittsalter.java</span><button type="button" data-copy>Kopieren</button></figcaption>
+          <pre tabindex="0"><span class="n">import</span> java.util.Scanner;<br>
+<span class="n">public class</span> Durchschnittsalter {
+     public <span class="n"> static void</span> <span class="k">main</span>(String[] args) {
+
+          Scanner scan = <span class="n">new</span> Scanner(System.<span class="p">in</span>);
+          <span class="g">// Variablen</span>
+          <span class="n">int</span> alter1;
+          <span class="n">int</span> alter2;
+          <span class="n">int</span> alter3;
+            
+          <span class="g">// Output == Abfrage</span>
+          System.<span class="p">out</span>.println(<span class="s">"</span><span class="n">\n</span><span class="s">Durchschnittsalter Rechner:"</span>);
+          System.<span class="p">out</span>.print(<span class="s">"Erstes Alter ---> "</span>);
+          alter1 = scan.nextInt();
+          System.<span class="p">out</span>.print(<span class="s">"Zweites Alter ---> "</span>);
+          alter2 = scan.nextInt();
+          System.<span class="p">out</span>.print(<span class="s">"Drittes Alter ---> "</span>);
+          alter3 = scan.nextint();
+
+          <span class="g">// Rechnung</span>
+          <span class="n">int</span> durchschnittsalter = (alter1 + alter2 + alter3) / 3;
+ 
+          <span class="g">// Output == Lösungssatz</span>
+          System.<span class="p">out</span>.printf(<span class="s">"%nDas Durchschnittsalter beträgt %.2f."</span>, durchschnittsalter);
+     }
+}</code></pre>
+        </figure>
+        <p></p>
+
+      <d1 class="explain">
+        <dt><code>import java.util.Scanner</code></dt>
+        <dd>Erklärung import</dd>
+      </d1>
+        <p></p>
+
+        <details class="details-start">
+          <summary class="b">Weitere Übungen</summary>
+          <p><strong>Aufgabe 1</strong>: Erstelle ein kleines Anmelde-Fenster indem du nach einem Benutzernamen fragst und nach einem Passwort</p>
+        </details>
+      </details>  
         
         <!-- <span class ="k" ist Blau // <span class ="s" ist Grün // <span class ="n" ist Orange // <span class="p" ist Pink // <span class="g" ist Grau -->
       </div>
