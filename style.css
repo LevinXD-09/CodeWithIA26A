@@ -372,8 +372,8 @@ details.details-klick p {
     justify-content: center;
     align-items: center;
     text-align: center;
-    min-height: auto;
-    padding: 40px 0 24px;
+    min-height: auto !important; 
+    padding: 40px 0 24px !important;
 }
 
 .hero-grid-second {
