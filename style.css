@@ -390,3 +390,378 @@ details.details-klick p {
     text-align: center;
 }
 
+
+/* ==========================================
+   ÜBERARBEITUNG DES HANDY/TABLET DESIGNS
+   ========================================== */
+
+/* ===== Tablet ===== */
+@media (max-width: 860px) {
+
+    .wrap {
+        padding-left: 24px;
+        padding-right: 24px;
+    }
+
+    /* Kopfzeile */
+    .bar {
+        gap: 10px;
+    }
+
+    .site-nav {
+        min-width: 0;
+        max-width: 100%;
+        overflow-x: auto;
+    }
+
+    .site-nav a {
+        padding: 7px 11px;
+        font-size: 0.9rem;
+    }
+
+    /* Hero */
+    .hero {
+        padding: 48px 0 56px;
+    }
+
+    .hero-grid {
+        grid-template-columns: 1fr;
+        gap: 36px;
+    }
+
+    .hero-text {
+        text-align: center;
+    }
+
+    .hero-lead {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .hero-actions {
+        justify-content: center;
+    }
+
+    .hero-title {
+        font-size: clamp(5rem, 13vw, 7rem);
+    }
+
+    /* Code-Fenster */
+    .stepper {
+        width: 100%;
+        max-width: 600px;
+        margin: 0 auto;
+    }
+
+    /* Themenbereiche */
+    .topic {
+        grid-template-columns: 1fr;
+        gap: 18px;
+        padding: 42px 0;
+    }
+
+    .topic h2 {
+        position: static;
+        font-size: 1.6rem;
+    }
+
+    .prose {
+        max-width: 100%;
+    }
+
+    /* Erklärungen */
+    .explain {
+        grid-template-columns: max-content 1fr;
+        column-gap: 18px;
+    }
+
+    /* Trennlinien */
+    .trennlinie {
+        width: 100% !important;
+        margin: 24px 0 !important;
+    }
+}
+
+
+/* ===== Kleine Tablets und große Handys ===== */
+@media (max-width: 680px) {
+
+    .wrap {
+        padding-left: 20px;
+        padding-right: 20px;
+    }
+
+    .hero {
+        padding: 38px 0 44px;
+    }
+
+    .hero-title {
+        font-size: clamp(4rem, 15vw, 6rem);
+        margin-bottom: 18px;
+    }
+
+    .hero-pre {
+        font-size: 1.2rem;
+    }
+
+    .hero-lead {
+        font-size: 1.05rem;
+    }
+
+    .stepper-code {
+        font-size: 0.85rem;
+    }
+
+    .stepper-bar {
+        font-size: 0.75rem;
+    }
+
+    .stepper-note {
+        font-size: 0.92rem;
+    }
+
+    .topic {
+        padding: 34px 0;
+    }
+
+    .topic h2 {
+        font-size: 1.5rem;
+    }
+}
+
+
+/* ===== Handy ===== */
+@media (max-width: 560px) {
+
+    /* Grundlayout */
+    body {
+        font-size: 0.98rem;
+        line-height: 1.6;
+        overflow-x: hidden;
+    }
+
+    .wrap {
+        padding-left: 16px;
+        padding-right: 16px;
+    }
+
+    /* Kopfzeile */
+    .bar {
+        height: auto;
+        min-height: 56px;
+        gap: 8px;
+        justify-content: space-between;
+    }
+
+    .brand {
+        display: block;
+        font-size: 0.85rem;
+        flex-shrink: 0;
+    }
+
+    .site-nav {
+        flex: 1;
+        min-width: 0;
+        justify-content: flex-start;
+        gap: 2px;
+    }
+
+    .site-nav a {
+        padding: 7px 9px;
+        font-size: 0.8rem;
+    }
+
+    /* Hero */
+    .hero {
+        padding: 34px 0 42px;
+    }
+
+    .hero-grid {
+        gap: 28px;
+    }
+
+    .hero-text {
+        text-align: left;
+    }
+
+    .hero-pre {
+        font-size: 1.1rem;
+    }
+
+    .hero-title {
+        font-size: clamp(3.5rem, 17vw, 5rem);
+        letter-spacing: -0.055em;
+        margin: 5px 0 16px;
+    }
+
+    .hero-lead {
+        font-size: 1rem;
+        margin-bottom: 22px;
+    }
+
+    .hero-actions {
+        justify-content: flex-start;
+        gap: 12px;
+    }
+
+    .btn-main {
+        padding: 12px 20px;
+    }
+
+    /* Code-Fenster */
+    .stepper {
+        border-radius: 12px;
+        width: 100%;
+    }
+
+    .stepper-bar {
+        padding: 10px 12px;
+        font-size: 0.72rem;
+    }
+
+    .stepper-code {
+        padding: 12px 0;
+        font-size: 0.78rem;
+        line-height: 1.9;
+        overflow-x: auto;
+    }
+
+    .line {
+        padding-left: 10px;
+        padding-right: 10px;
+    }
+
+    .stepper-state {
+        grid-template-columns: 1fr auto;
+        gap: 12px;
+        padding: 12px;
+    }
+
+    .stepper-note {
+        padding: 12px;
+        min-height: auto;
+        font-size: 0.88rem;
+    }
+
+    .stepper-ctl {
+        padding: 12px;
+        gap: 6px;
+        flex-wrap: wrap;
+    }
+
+    .stepper-ctl button {
+        padding: 9px 12px;
+        font-size: 0.85rem;
+    }
+
+    /* Themenbereiche */
+    .topic {
+        grid-template-columns: 1fr;
+        gap: 14px;
+        padding: 32px 0;
+        scroll-margin-top: 65px;
+    }
+
+    .topic h2 {
+        position: static;
+        font-size: 1.45rem;
+    }
+
+    .prose {
+        width: 100%;
+        min-width: 0;
+    }
+
+    /* Erklärungen */
+    .explain {
+        grid-template-columns: 1fr;
+        gap: 2px;
+    }
+
+    .explain dd {
+        margin-bottom: 12px;
+    }
+
+    /* Code-Fenster bei Übungen */
+    .code-window {
+        width: 100%;
+        border-radius: 12px;
+    }
+
+    .code-window figcaption {
+        padding: 10px 12px;
+        font-size: 0.75rem;
+    }
+
+    .code-window pre {
+        padding: 14px 12px;
+        overflow-x: auto;
+    }
+
+    .code-window code {
+        font-size: 0.8rem;
+    }
+
+    /* Übungen und Details */
+    details > summary {
+        padding: 13px 0;
+        font-size: 0.92rem;
+    }
+
+    details p {
+        padding-left: 0;
+        font-size: 0.92rem;
+    }
+
+    /* Quiz */
+    .quiz-options {
+        gap: 8px;
+    }
+
+    .quiz-options button {
+        min-width: 0;
+        flex: 1;
+        padding: 12px 14px;
+    }
+
+    /* Trennlinien */
+    .trennlinie {
+        width: 100% !important;
+        margin: 20px 0 !important;
+    }
+
+    /* Footer */
+    .site-footer {
+        padding: 24px 16px;
+        font-size: 0.82rem;
+    }
+}
+
+
+/* ===== Sehr kleine Handys ===== */
+@media (max-width: 380px) {
+
+    .wrap {
+        padding-left: 12px;
+        padding-right: 12px;
+    }
+
+    .hero-title {
+        font-size: 3.3rem;
+    }
+
+    .brand {
+        font-size: 0.78rem;
+    }
+
+    .site-nav a {
+        padding: 6px 7px;
+        font-size: 0.75rem;
+    }
+
+    .stepper-ctl button {
+        padding: 8px 10px;
+        font-size: 0.78rem;
+    }
+}
+
